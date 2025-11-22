@@ -1,0 +1,67 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  background: whitesmoke;
+}
+
+h2 {
+  text-align: center;
+}
+.form-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+.submit-form {
+  width: 450px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.submit-form label {
+  font-size: 18px;
+  font-weight: 400;
+}
+
+.submit-form input,
+.submit-form textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #999;
+  border-radius: 5px;
+  font-size: 14px;
+  outline: none;
+  resize: none;
+}
+.btn {
+  /* border: 2px solid; */
+  display: flex;
+  justify-content: flex-start;
+  gap: 10px;
+}
+
+.btn button {
+  padding: 10px;
+  margin: 2px;
+  border: 2px;
+  border-radius: 6px;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+}
+.btn > button:first-child {
+  background-color: lightseagreen;
+}
+.btn > button:first-child:hover {
+  background-color: rgb(38, 169, 250);
+}
+.btn > button:last-child {
+  background-color: goldenrod;
+}
+.btn > button:last-child:hover {
+  background-color: red;
+}
